@@ -1,5 +1,7 @@
 <template>
- <div class="bg-gray-100 flex items-center justify-center  min-h-screen">
+  
+<div>
+<div class="bg-gray-100 flex items-center justify-center  min-h-screen">
   
 <div class="bg-white p-8  rounded-xl shadow-lg  lg:w-2/6 md-1/4 sm:1/2 "> 
                 <img src="../../public/assets/image/logo.jpg" class="rounded-full w-28 h-28 mx-auto mb-4">
@@ -8,14 +10,14 @@
                      <hr class="my-6 border-gray-300">
 
                 <form  @submit.prevent="login">
-                    <!-- email field -->
+            
                     <div class="mb-4  items-center" >
                         <label class="block mb-1" for="email">អុីមែល</label> 
                         <input v-model="form.email"
                                 type="email" 
                                 placeholder="សូមបញ្ចូលអុីមែល" class="w-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-md px-3 py-2"/>
                     </div>
-                            <!-- password field -->
+                            
                     <div class="mb-4 items-center" >
                           <label class="block mb-1  font-medium" for="password" >លេខសំងាត់</label>  
                         <input 
@@ -38,11 +40,13 @@
                 
         </div>
    </div>
- 
-       
+
+</div>
+
 </template>
 
 <script setup>
+
 
 import axios from '../axios';
 import {useAuthStore} from '../store/auth'
@@ -80,6 +84,7 @@ async function login(){
     
 
 }
+   
 
 </script>
 

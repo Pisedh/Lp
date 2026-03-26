@@ -6,33 +6,24 @@
                 <img src="../../public/assets/image/logo.jpg" class=" rounded-full w-44 items-center mx-auto mb-5" >
 
                 <ul >
-                    <!-- home menu  -->
                     <li >
-                        <a href="#" class="p-3 flex text-black hover:bg-gray-200 gap-3">
-                      <svg xmlns="http://www.w3.org/2000/svg" height="27px" width="27px" viewBox="0 0 640 640">
-                        <path d="M304 70.1C313.1 61.9 326.9 61.9 336 70.1L568 278.1C577.9 286.9 578.7 302.1 569.8 312C560.9 321.9 545.8 322.7 535.9 313.8L527.9 306.6L527.9 511.9C527.9 547.2 499.2 575.9 463.9 575.9L175.9 575.9C140.6 575.9 111.9 547.2 111.9 511.9L111.9 306.6L103.9 313.8C94 322.6 78.9 321.8 70 312C61.1 302.2 62 287 71.8 278.1L304 70.1zM320 120.2L160 263.7L160 512C160 520.8 167.2 528 176 528L224 528L224 424C224 384.2 256.2 352 296 352L344 352C383.8 352 416 384.2 416 424L416 528L464 528C472.8 528 480 520.8 480 512L480 263.7L320 120.3zM272 528L368 528L368 424C368 410.7 357.3 400 344 400L296 400C282.7 400 272 410.7 272 424L272 528z"/></svg>
+                        <a href="" class="p-3 flex text-black hover:bg-gray-200 gap-3">
+                      <svg xmlns="http://www.w3.org/2000/svg"  height="27px" width="27px" viewBox="0 0 640 640"><path d="M341.8 72.6C329.5 61.2 310.5 61.2 298.3 72.6L74.3 280.6C64.7 289.6 61.5 303.5 66.3 315.7C71.1 327.9 82.8 336 96 336L112 336L112 512C112 547.3 140.7 576 176 576L464 576C499.3 576 528 547.3 528 512L528 336L544 336C557.2 336 569 327.9 573.8 315.7C578.6 303.5 575.4 289.5 565.8 280.6L341.8 72.6zM304 384L336 384C362.5 384 384 405.5 384 432L384 528L256 528L256 432C256 405.5 277.5 384 304 384z"/></svg>
                             ផ្ទាំងគ្រប់គ្រង</a>
-                            </li>
+                    </li>
 
-
-                            <!-- add renter menu  -->
-                            <li>
-                        <a href="#" class="p-3 flex gap-3 text-black hover:bg-gray-200">
-                            <svg xmlns="http://www.w3.org/2000/svg" height="27px" width="27px" viewBox="0 0 640 640">
-                                <path d="M352 128C352 110.3 337.7 96 320 96C302.3 96 288 110.3 288 128L288 288L128 288C110.3 288 96 302.3 96 320C96 337.7 110.3 352 128 352L288 352L288 512C288 529.7 302.3 544 320 544C337.7 544 352 529.7 352 512L352 352L512 352C529.7 352 544 337.7 544 320C544 302.3 529.7 288 512 288L352 288L352 128z"/></svg>
-                                    បន្ថែម
-                                </a>
-                       </li>
-                          
-                           
-
+                     <li>
+                        <RouterLink to="/user" class="p-3 flex gap-3 text-black hover:bg-gray-200">
+                            <svg xmlns="http://www.w3.org/2000/svg"  height="27px" width="27px" viewBox="0 0 640 640">><path d="M320 312C386.3 312 440 258.3 440 192C440 125.7 386.3 72 320 72C253.7 72 200 125.7 200 192C200 258.3 253.7 312 320 312zM290.3 368C191.8 368 112 447.8 112 546.3C112 562.7 125.3 576 141.7 576L498.3 576C514.7 576 528 562.7 528 546.3C528 447.8 448.2 368 349.7 368L290.3 368z"/></svg>
+                            User
+                        </RouterLink>
+                    </li>
+                              
                         <button @click="logout" class=" flex gap-3 p-3 hover:bg-gray-200 w-full">
                             <svg xmlns="http://www.w3.org/2000/svg" width="27px" height="27px" viewBox="0 0 640 640">
                                 <path d="M224 160C241.7 160 256 145.7 256 128C256 110.3 241.7 96 224 96L160 96C107 96 64 139 64 192L64 448C64 501 107 544 160 544L224 544C241.7 544 256 529.7 256 512C256 494.3 241.7 480 224 480L160 480C142.3 480 128 465.7 128 448L128 192C128 174.3 142.3 160 160 160L224 160zM566.6 342.6C579.1 330.1 579.1 309.8 566.6 297.3L438.6 169.3C426.1 156.8 405.8 156.8 393.3 169.3C380.8 181.8 380.8 202.1 393.3 214.6L466.7 288L256 288C238.3 288 224 302.3 224 320C224 337.7 238.3 352 256 352L466.7 352L393.3 425.4C380.8 437.9 380.8 458.2 393.3 470.7C405.8 483.2 426.1 483.2 438.6 470.7L566.6 342.7z"/></svg>
-                                            Logout
+                                 Logout
                         </button>
-                    
-                    
                 </ul>
 
 
@@ -53,7 +44,7 @@
                 <button @click="toggleMenu"
                  class="flex items-center gap-2  rounded cursor-pointer" >
                         <img src="../.././public/assets/image/icons/logo.jpg" class="w-10 h-10 rounded-full border border-gray-200">
-                    <span class="font-medium">Admin</span>
+                    <span class="font-medium">amin</span>
                 </button>
 
                 <div class="absolute   right-0  mt-2 w-35 h-32 bg-white border border-gray-200 rounded-lg  shadow" 
@@ -80,9 +71,16 @@
                 </div>
             </header>
 
+            <main class=" p-6">
+                <RouterView/>
+            </main>
+
 
 
         </div>
+
+                 
+
     </div>
 </template>
 
@@ -90,14 +88,16 @@
 
 <script setup>
 import axios from '../axios';
-import {useRouter} from 'vue-router'
+import {RouterLink, RouterView , useRouter} from 'vue-router'
 import {useAuthStore} from '../store/auth'
 import { ref } from 'vue';
 
 const router = useRouter()
 const authstore = useAuthStore()
-
 const dropdown = ref(false)
+const showmodel = ref(false)
+
+
 
 function toggleMenu(){
     dropdown.value = !dropdown.value 
